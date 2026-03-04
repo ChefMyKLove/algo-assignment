@@ -4,7 +4,8 @@
   "description": "Inventory demo",
   "main": "inventory.js",
   "scripts": {
-    "start": "node inventory.js"
+    "start": "node inventory.js",
+    "serve": "node server.js"
   },
   "author": "",
   "license": "MIT"
