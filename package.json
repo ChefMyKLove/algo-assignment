@@ -1,0 +1,11 @@
+{
+  "name": "algoassign",
+  "version": "1.0.0",
+  "description": "Inventory demo",
+  "main": "inventory.js",
+  "scripts": {
+    "start": "node inventory.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
